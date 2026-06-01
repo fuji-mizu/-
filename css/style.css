@@ -234,42 +234,43 @@ li {
   top: -60px;
 }
 
-.copy-sub::before {
+.bg-test1::before {
   content: "";
   position: absolute;
-  width: 150px;
-  height: 220px;
+  width: 180%;
+  height: 200%;
   background-image: url("../img/bg-yellow.png");
   background-size: contain;
   background-repeat: no-repeat;
   z-index: -1;
-  right: -25px;
-  top: 165px;
-
+  top: 40%;
+  left: 50%;
+  transform: translateX(-50%);
   opacity: 0;
   animation: fadeText 1s ease forwards;
   animation-delay: 0.3s;
 }
 
 .copy-with-bg {
-  position: relative;
-  top: 60px;
-  z-index: 1;
+  margin-top: 32px;
 }
 
-.copy-with-bg::before {
+.bg-test {
+  position: relative;
+}
+
+.bg-test::before {
   content: "";
   position: absolute;
-  width: 150px;
-  height: 200px;
-  transform: rotate(90deg);
+  width: 180%;
+  height: 200%;
   background-image: url("../img/bg-pink.png");
   background-size: contain;
   background-repeat: no-repeat;
   z-index: -1;
-
-  right: -45px;
-  bottom: -10px;
+  top: -20%;
+  left: 50%;
+  transform: translateX(-50%);
 }
 
 /* 縦文字の動き */

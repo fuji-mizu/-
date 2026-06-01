@@ -202,22 +202,6 @@
     top: 0;
   }
 
-  .copy-sub::before,
-  .copy-with-bg::before {
-    transform: scale(0.8);
-  }
-
-  .copy-sub::before {
-    right: -40px;
-    top: 190px;
-  }
-
-  .copy-with-bg::before {
-    right: -45px;
-    top: 250px;
-    transform: rotate(90deg);
-  }
-
   /* 右画像 */
   .mv-image-area {
     width: 80%;
@@ -325,10 +309,8 @@
   }
 
   /* ピンク背景 */
-  .copy-with-bg::before {
-    right: -52px;
-    top: 180px;
-    transform: rotate(90deg) scale(0.65);
+  .bg-test::before {
+    top: -20px;
   }
 
   /* 右画像 */
@@ -558,8 +540,6 @@
 
 }
 
-  
-
 @media (max-width: 420px) {
 /* header */
   .sp-br {
@@ -640,27 +620,20 @@
     top: 10px;
   }
 
-  .copy-sub::before,
-  .copy-with-bg::before {
-    transform: scale(0.65);
+  /* 黄色の背景 */
+  .bg-test1::before {
+    top: 85px;
+    left: 15px;
   }
 
   .copy-with-bg {
     top: 39px;
   }
 
-  /* 黄色背景 */
-  .copy-sub::before {
-    right: -65px;
-    top: 18px;
-    transform: scale(0.4);
-  }
-
   /* ピンク背景 */
-  .copy-with-bg::before {
-    right: -65px;
-    top: 40px;
-    transform: rotate(90deg) scale(0.4);
+  .bg-test::before {
+    top: -8px;
+    left: 8px;
   }
 
   .mv-image-area {
@@ -742,6 +715,16 @@
   .worry-title::after {
     width: 260px;
     margin-top: 14px;
+  }
+
+  .worry-photo {
+    width: 100px;
+    height: 100px;
+  }
+
+  .worry-balloon-wrap {
+    width: 100px;
+    margin: -5px auto 0;
   }
 
 /* meal */
@@ -828,7 +811,7 @@
     font-size: 14px;
     line-height: 1;
     margin: 0 0 22px;
-    text-align: left;
+    text-align: center;
   }
 
   /* flow */
@@ -943,8 +926,11 @@
 
 }
 
-
 @media (max-width: 360px) {
+  body {
+    overflow-x: hidden;
+  }
+
 /* mv */
   .mv-copy-group {
     left: 55%;
@@ -968,6 +954,18 @@
     font-size: 15px;
     line-height: 1.7;
     letter-spacing: 0.05em;
+  }
+
+  /* 黄色の背景 */
+  .bg-test1::before {
+    top: 80px;
+    left: 16px;
+  }
+
+  /* ピンク背景 */
+  .bg-test::before {
+    top: -8px;
+    left: 11px;
   }
 
 /* worry */
